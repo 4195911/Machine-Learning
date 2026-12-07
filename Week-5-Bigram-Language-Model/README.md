@@ -1,6 +1,6 @@
 Week 5 — Bigram Character Language Model
 
-A character-level Bigram Language Model built from scratch using Python and NumPy.
+A character-level Bigram Language Model.
 
 Overview
 
@@ -29,5 +29,3 @@ What I Learned
 - Why probability distributions must sum to 1.
 - How to evaluate a language model using Negative Log-Likelihood.
 - Why a bigram model has limitations: it only considers the previous character, so generated names can lack meaningful structure.
-
-Note: Results are from one run using random seed 0.
