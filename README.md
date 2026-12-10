@@ -9,6 +9,7 @@ Machine learning models built from scratch in Python and NumPy, to understand th
 | 3 | [Neural Networks](Week-3-Neural-Networks/README.md) | XOR, gradient checking, digit classifier (ReLU, softmax, mini-batch, L2) |
 | 4 | [PCA](Week-4-PCA/README.md) | PCA from scratch; 784 to 148 inputs, about 3.3x faster training, similar test accuracy |
 | 5 | [Bigram Language Model](Week-5-Bigram-Language-Model/README.md) | Character counts, add-one smoothing, probabilities, negative log-likelihood |
+| 6 | [Bigram Neural Network](Week-6-Bigram-Neural-Net/README.md) | One-hot, softmax, hand-written gradient, learning rates, momentum, embedding lookup |
 
 ## Approach
 
